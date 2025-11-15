@@ -1,0 +1,49 @@
+body {
+    background-color: #8B4513; /* Marrón tipo "saddle brown" */
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.servicios {
+    padding: 50px 20px;
+    background-color: #a66a08;
+    text-align: center;
+}
+
+.servicios h2 {
+    color: #f9f4f1;
+    margin-bottom: 20px;
+}
+
+.servicios-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.servicio {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.servicio img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.servicio h3 {
+    color: #8b5e3c;
+    margin-bottom: 10px;
+}
+
+.servicio p {
+    font-size: 14px;
+    color: #333;
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpintería Z</title>
+    <!-- Enlazamos el CSS separado -->
+    <link rel="stylesheet" href="carpinteria.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="resource/a1f7a6df9aa2c191c93aba1aa388e87e.jpg" alt="a1f7a6df9aa2c191c93aba1aa388e87e">
+        <h1>Carpintería Z</h1>
+    </header>
+
+    <!-- Menú -->
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="../productos.html">Productos</a>
+        <a href="../servicios.html">Servicios</a>
+        <a href="../contacto.html">Contactos</a>
+        <a href="../buscador.html">Buscador</a>
+        <a href="../carrito.html">Carrito</a>
+        <a href="../registrarme.html">Crear Cuenta</a>
+        <a href="../restauracion.html">Restauraciones</a>
+        <a href="../quinese.html">Quiénes Somos</a>
+    </nav>
+
+    <!-- Sección principal de productos -->
+    <section class="slider">
+        <div class="producto">
+            <img src="resource/D_NQ_NP_698700-MLM80147380273_102024-O-set-2-bancos-altos-madera-rest-para-barra-bar-cera-rustica.jpg" alt="silla">
+            <h3>Sillas</h3>
+            <p>$1000</p>
+            <button>Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="resource/mesa1.jpg" alt="Mesa">
+            <h3>Mesa</h3>
+            <p>$1500</p>
+            <button>Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="resource/puereta1.jpg" alt="Puerta">
+            <h3>Puerta</h3>
+            <p>$2000</p>
+            <button>Agregar al carrito</button>
+        </div>
+    </section>
+
+    <!-- Sección Productos Destacados -->
+
+    <section class="destacados">
+        <h2>Productos Destacados y en Stock</h2>
+        <div class="productos-destacados">
+            <div class="producto">
+                <img src="resource/banca1.jpg" alt="Banca">
+                <h3>Banca</h3>
+                <p>$1200</p>
+                <button>Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="resource/mesa2.jpg" alt="Mesa">
+                <h3>Mesa</h3>
+                <p>$1800</p>
+                <button>Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="resource/perchero1.jpg" alt="perchero">
+                <h3>Perchero</h3>
+                <p>$2200</p>
+                <button>Agregar al carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de contacto -->
+    <section class="contacto">
+        <h2>Contáctanos</h2>
+        <div class="contacto-info">
+            <div class="info">
+                <h3>Teléfono</h3>
+                <p>+549387536138</p>
+                <h3>Ubicación</h3>
+                <p>Barrio Atocha, MNZ Lote, Salta, Argentina</p>
+                <h3>Síguenos en redes sociales</h3>
+                <p>
+                    <a href="#" target="_blank">Facebook</a> | 
+                    <a href="#" target="_blank">Instagram</a> | 
+                    <a href="#" target="_blank">WhatsApp</a>
+                </p>
+            </div>
+        </div>
+    </section>
+<!-- Carrito de compras -->
+<section class="carrito">
+    <link rel="stylesheet" href="carrito.css">
+  <h2>🛒 Carrito de Compras</h2>
+  <ul id="lista-carrito"></ul>
+  <p>Total: $<span id="total">0</span></p>
+  <button id="vaciar-carrito">Vaciar carrito</button>
+</section>
+<script src="carrito.js"></script>
+</body>
+</html>

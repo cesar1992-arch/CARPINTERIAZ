@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpintería Familiar - Productos</title>
+    <link rel="stylesheet" href="productos.css">
+    
+</head>
+<body>
+
+    <!-- Menú de categorías -->
+    <section class="productos-categorias">
+        <h2>Categorías de Productos</h2>
+        <nav class="categorias">
+            <a href="#" data-categoria="inicio">Inicio</a>
+            <a href="#" data-categoria="todos">Todos</a>
+            <a href="#" data-categoria="puertas">Puertas</a>
+            <a href="#" data-categoria="ventanas">Ventanas</a>
+            <a href="#" data-categoria="mesas">Mesas</a>
+            <a href="#" data-categoria="portones">Portones</a>
+            <a href="#" data-categoria="bancas">Bancas</a>
+            <a href="#" data-categoria="sillas">Sillas</a>
+            <a href="#" data-categoria="otros">Otros</a>
+        </nav>
+    </section>
+
+    <!-- Productos -->
+    <section class="productos-lista">
+
+        <!-- Mesas -->
+        <div class="producto" data-categoria="mesas">
+            <img src="resource/mesaproductos.jpg" alt="Mesa de roble">
+            <h3>Mesa de roble</h3>
+            <p>Precio: $2500</p>
+            <p>Tipo de madera: Roble</p>
+            <p>Medio de envío: Retiro en local o envío a domicilio</p>
+            <p>Dirección del local: Barrio Atocha, Salta, Argentina</p>
+            <button>Agregar al carrito</button>
+            <details>
+                <summary>Ficha técnica</summary>
+                <ul>
+                    <li>Medidas: 2m x 1m x 0.75m</li>
+                    <li>Acabado: Barniz natural</li>
+                    <li>Peso: 30kg</li>
+                    <li>Capacidad: 6 personas</li>
+                    <li>Garantía:   </li>
+                </ul>
+            </details>
+        </div>
+
+        <!-- Sillas -->
+        <div class="producto" data-categoria="Bancas">
+            <img src="resource/bnacaproducto.jpg" alt="Banca de roble">
+            <h3>Banca de roble</h3>
+            <p>Precio: $800</p>
+            <p>Tipo de madera: Roble</p>
+            <p>Medio de envío: Retiro en local o envío a domicilio</p>
+            <p>Dirección del local: Barrio Atocha, Salta, Argentina</p>
+            <button>Agregar al carrito</button>
+            <details>
+                <summary>Ficha técnica</summary>
+                <ul>
+                    <li>Medidas: 0.5m x 0.5m x 0.120m</li>
+                    <li>Acabado: Barniz natural</li>
+                    <li>Peso: 10kg</li>
+                    <li>Capacidad: 3 persona</li>
+                    <li>Garantía: 6 meses</li>
+                </ul>
+            </details>
+        </div>
+
+        <!-- Puedes agregar más productos siguiendo este mismo formato -->
+
+    </section>
+
+<!-- Carrito de compras -->
+<section class="carrito">
+    <link rel="stylesheet" href="carrito.css">
+  <h2>🛒 Carrito de Compras</h2>
+  <ul id="lista-carrito"></ul>
+  <p>Total: $<span id="total">0</span></p>
+  <button id="vaciar-carrito">Vaciar carrito</button>
+</section>
+<script src="carrito.js"></script>
+    <script src="productos.js"></script>
+</body>
+</html>

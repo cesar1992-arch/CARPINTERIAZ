@@ -1,0 +1,47 @@
+.restauraciones-detalle {
+    padding: 50px 20px;
+    background-color: #9e5928;
+    text-align: center;
+}
+
+.restauracion-detalle {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 50px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.imagenes-antes-despues {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.imagen-antes, .imagen-despues {
+    text-align: center;
+}
+
+.imagen-antes img, .imagen-despues img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 5px;
+}
+
+.info-restauracion {
+    flex: 1;
+    padding: 20px;
+    text-align: left;
+}
+
+.info-restauracion h3 {
+    color: #6c3917;
+}
+
+.info-restauracion p {
+    margin: 5px 0;
+}

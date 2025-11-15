@@ -1,0 +1,75 @@
+/* Formulario de contacto completo */
+body {
+    background-color: #8B4513; /* Marrón tipo "saddle brown" */
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.formulario-contacto {
+    background-color: #fff;
+    padding: 30px 20px;
+    margin: 30px auto;
+    max-width: 700px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.formulario-contacto h2 {
+    text-align: center;
+    color: #8B4513;
+    margin-bottom: 20px;
+}
+
+/* Información de la empresa */
+.formulario-contacto .info-empresa {
+    background-color: #f0e6dc;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.formulario-contacto .info-empresa p {
+    margin: 8px 0;
+}
+
+/* Formulario del cliente */
+.formulario-contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario-contacto label {
+    font-weight: bold;
+    color: #333;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    padding: 10px;
+    border: 1px solid #A0522D;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    outline: none;
+    border-color: #8B4513;
+}
+
+.formulario-contacto button {
+    background-color: #8B4513;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.formulario-contacto button:hover {
+    background-color: #A0522D;
+}

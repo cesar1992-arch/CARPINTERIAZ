@@ -1,0 +1,16 @@
+.quienes-somos {
+    background-color: #f9f4ef;
+    padding: 40px;
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.quienes-somos h2 {
+    text-align: center;
+    color: #8b5e3c;
+    margin-bottom: 20px;
+}
